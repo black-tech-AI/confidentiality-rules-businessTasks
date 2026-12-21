@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cameroun Business Tax – Confidentialité et suppression de compte</title>
+<meta name="description" content="Politique de confidentialité et procédure de suppression de compte de l'application mobile Cameroun Business Tax.">
+<style>
+  :root { --bg:#fff; --fg:#1d2433; --muted:#5b6578; --accent:#0a7d4f; --line:#dfe4ec; --card:#f5f7fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12161f; --fg:#e8ecf3; --muted:#9aa5b8; --accent:#4cc38a; --line:#2a3242; --card:#1a2030; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:1.8rem; margin:.2em 0; }
+  h2 { font-size:1.25rem; margin-top:2em; padding-top:.6em; border-top:1px solid var(--line); color:var(--accent); }
+  p, li { color:var(--fg); }
+  .muted { color:var(--muted); font-size:.92rem; }
+  nav { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 16px; margin:20px 0; }
+  nav a { margin-right:14px; color:var(--accent); }
+  a { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:.93rem; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--card); }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 16px; }
+  @media (max-width:560px) { table { display:block; overflow-x:auto; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cameroun Business Tax</h1>
+  <p class="muted">Application mobile d'aide à la tenue des opérations et à la préparation de la déclaration statistique et fiscale (DSF) des petits entrepreneurs.</p>
+
+  <nav>
+    <a href="#confidentialite" style=" text-decoration : none;">Politique de confidentialité</a>
+    <a href="#suppression"style=" text-decoration : none;"bgt->Suppression du compte</a>
+    <a href="#contact"style=" text-decoration : none;"bgt->Contact</a>
+  </nav>
+
+  <h2 id="confidentialite">1. Politique de confidentialité</h2>
+
+  <p><strong>Responsable du traitement :</strong> Nganya,Ngouadjo,Kabore?Maffo, développeur de l'application, étudiant en Licence 3. Contact : <a href="mailto:nganyasharon@gmail.com" style=" text-decoration : none;">nganyasharon@gmail.com</a>.</p>
+
+  <p>Cette politique explique quelles données l'application collecte, pourquoi, avec qui elles sont partagées et comment vous pouvez les contrôler.</p>
+
+  <h3>1.1 Données collectées</h3>
+  <table>
+    <thead><tr><th>Donnée</th><th>Pourquoi</th></tr></thead>
+    <tbody>
+      <tr><td>Nom et numéro de téléphone du compte (le numéro sert d'identifiant de connexion)</td><td>Créer et sécuriser votre compte, vous reconnaître à la connexion.</td></tr>
+      <tr><td>Mot de passe</td><td>Authentification. Il n'est jamais stocké en clair : seul un condensé chiffré est conservé par le service d'authentification.</td></tr>
+      <tr><td>Code de récupération (conservé sous forme de condensé)</td><td>Réinitialiser votre mot de passe si vous l'oubliez.</td></tr>
+      <tr><td>Données de votre entreprise : nom, régime fiscal, exercices, ventes, dépenses, catégories, clients, justificatifs (photos de reçus), alertes</td><td>Fonctionnement principal de l'application : tenue des opérations et préparation de la DSF.</td></tr>
+      <tr><td>Documents générés (PDF, Excel)</td><td>Vous permettre de télécharger et partager vos états.</td></tr>
+      <tr><td>Numéro de téléphone du payeur et opérateur (MTN ou Orange), montant et statut d'une demande de paiement Mobile Money</td><td>Demander et suivre un paiement d'un client pour une vente à crédit, uniquement si vous utilisez cette fonction.</td></tr>
+      <tr><td>Journaux techniques du serveur (date, adresse IP, appel effectué) conservés brièvement</td><td>Sécurité, détection d'abus, diagnostic des pannes.</td></tr>
+    </tbody>
+  </table>
+  <p>L'application <strong>ne collecte pas</strong> votre position géographique, vos contacts, votre carnet d'adresses, vos SMS, ni d'identifiant publicitaire, et ne contient aucune publicité.</p>
+
+  <h3>1.2 Utilisation des données</h3>
+  <p>Vos données sont utilisées uniquement pour faire fonctionner l'application. Elles ne sont <strong>ni vendues, ni louées, ni utilisées à des fins publicitaires ou de profilage</strong>. Chaque utilisateur ne peut accéder qu'à ses propres données.</p>
+
+  <h3>1.3 Prestataires techniques</h3>
+  <p>Pour fonctionner, l'application s'appuie sur les services suivants, qui traitent des données en notre nom :</p>
+  <ul>
+    <li><strong>Supabase</strong> : base de données, authentification et stockage des fichiers (justificatifs, documents générés).</li>
+    <li><strong>Render</strong> : hébergement du serveur de l'application.</li>
+    <li><strong>Campay</strong> : service de paiement Mobile Money, utilisé uniquement lorsque vous demandez un paiement à un client. Dans la version actuelle de test, il s'agit d'un environnement de démonstration : aucun argent réel n'est échangé.</li>
+  </ul>
+  <p>Vos données peuvent donc être traitées sur des serveurs situés hors du Cameroun, notamment en Europe. Les échanges entre l'application et le serveur sont chiffrés (HTTPS).</p>
+
+  <h3>1.4 Sécurité</h3>
+  <p>Les échanges sont chiffrés en transit. Les mots de passe sont protégés par le service d'authentification. L'accès aux données est limité à votre compte. Les fichiers privés ne sont accessibles que par des liens temporaires. Aucun système n'étant parfaitement sûr, nous ne pouvons pas garantir une sécurité absolue.</p>
+
+  <h3>1.5 Durée de conservation</h3>
+  <p>Vos données sont conservées tant que votre compte existe. À la suppression du compte (voir la section 2), elles sont effacées. Les journaux techniques sont conservés pour une courte durée seulement.</p>
+
+  <h3>1.6 Vos droits</h3>
+  <p>Vous pouvez à tout moment consulter et corriger vos informations dans l'application, exporter vos états (PDF, Excel) et supprimer votre compte. Pour toute autre demande concernant vos données, écrivez-nous à l'adresse indiquée dans la section Contact.</p>
+
+  <h3>1.7 Enfants</h3>
+  <p>L'application s'adresse à des entrepreneurs adultes. Elle n'est pas destinée aux moins de 18 ans.</p>
+
+  <h3>1.8 Modifications</h3>
+  <p>Cette politique peut évoluer. La date de dernière mise à jour figure en haut de cette page.</p>
+
+  <h2 id="suppression">2. Suppression du compte et des données</h2>
+
+  <div class="box">
+    <p><strong>Depuis l'application (méthode recommandée) :</strong></p>
+    <ol>
+      <li>Ouvrez Cameroun Business Tax et connectez-vous.</li>
+      <li>Allez dans <strong>Paramètres → Supprimer mon compte</strong>.</li>
+      <li>Saisissez votre mot de passe pour confirmer.</li>
+    </ol>
+    <p><strong>Sans accès à l'application :</strong> envoyez un e-mail à <a href="mailto:nganyasharon@gmail.com"; style=" text-decoration : none;">nganyasharon@gmail.com</a> avec pour objet « Suppression de compte Cameroun Business Tax », en indiquant le nom et le numéro de téléphone du compte. Pour vérifier qu'il s'agit bien de vous, nous pourrons vous demander une confirmation avant de supprimer le compte.</p>
+  </div>
+
+  <p><strong>Ce qui est supprimé :</strong> votre compte et vos identifiants, votre profil, votre entreprise et tous vos exercices, opérations, clients, alertes, demandes de paiement, justificatifs et documents générés.</p>
+  <p><strong>Délai :</strong> la suppression depuis l'application est immédiate et irréversible. Pour une demande par e-mail, le délai est d'au plus 30 jours.</p>
+  <p><strong>Ce qui peut subsister :</strong> des sauvegardes techniques du fournisseur de base de données peuvent contenir vos données pendant une courte période avant leur effacement définitif ; elles ne sont pas utilisées.</p>
+
+  <h2 id="contact">3. Contact</h2>
+  <p>Nganya Tchakounte<br>
+  E-mail : <a href="mailto:nganyasharon@gmail.com" style=" text-decoration : none;" >nganyasharon@gmail.com</a></p>
+</main>
+</body>
+</html>
